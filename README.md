@@ -17,7 +17,7 @@
 
 ## 🎯 About Me
 
-I'm a **Quantitative Developer** passionate about applying advanced mathematics, machine learning, and computational techniques to solve complex financial problems. Currently pursuing my **MSc in Financial Engineering** at Mohammed VI Polytechnic University.
+I'm a **Quantitative Developer** passionate about applying advanced mathematics, machine learning, and computational techniques to solve complex financial problems. Recently Graduated with a **MSc in Financial Engineering** at Mohammed VI Polytechnic University.
 
 - 🔭 Working on **Central Clearing Counterparty Risk Modeling**
 - 🌱 Exploring **Constraint Programming** for financial derivatives
